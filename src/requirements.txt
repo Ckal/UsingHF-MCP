@@ -1,5 +1,5 @@
-gradio>=4.0.0 
-gradio>=4.0.0[mcp] 
+gradio>=4.44.0 
+gradio>=4.44.0[mcp] 
 transformers>=4.35.0 
 torch 
 sentence_transformers>=4.35.0 
